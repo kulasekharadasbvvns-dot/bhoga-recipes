@@ -1,0 +1,6 @@
+{
+  "appId": "com.bhoga.recipes",
+  "appName": "Bhoga Recipes",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}

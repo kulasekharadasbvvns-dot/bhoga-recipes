@@ -1,0 +1,11 @@
+{
+  "name": "bhoga-recipe-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bhoga Recipes app wrapper (Capacitor)",
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/cli": "^6.2.4",
+    "@capacitor/core": "^6.2.4"
+  }
+}
