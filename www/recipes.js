@@ -57,7 +57,7 @@ window.RECIPES = [
   },
   {
     id: "momfali-chakhna", name: "Momfali Chakhna", category: "Snacks", emoji: "🥜",
-    ingredients: ["Gram flour (besan) – 1 bowl", "Salt – some", "Citric acid – ½ tsp", "Baking soda – ¼ tsp", "Tandoori colour – optional", "Water – 1 bowl/cup", "Oil – for frying", "Time – 7–8 minutes"],
+    ingredients: ["Peanuts (Moongfali) – 2–2.5 bowl", "Gram flour (besan) – 1 bowl","Salt – some", "Citric acid – ½ tsp", "Baking soda – ¼ tsp", "Tandoori colour – optional", "Water – 1 bowl/cup", "Oil – for frying", "Time – 7–8 minutes"],
     masala: ["Black pepper – 25–30 pieces", "Cloves – 10–12 pieces", "Cinnamon stick – 1 piece", "Cumin seeds – some", "Black salt – 1 tsp", "Kashmiri red chilli powder – 2 tsp", "Dried mango powder (amchur) – 1 tsp", "Rock salt (sendha namak) – some", "Chat masala – 1 tsp", "Coriander powder – 1 tsp"],
     steps: [],
     missing: "The book gives ingredients and frying time only. The mixing and frying method is not written in the book."
@@ -93,7 +93,7 @@ window.RECIPES = [
   },
   {
     id: "upama", name: "Upama", category: "Breakfast", emoji: "🍚",
-    ingredients: ["Suji (semolina)", "Water – 3 cups (ratio 1:3)", "Oil – 2 tbsp", "Ghee – 1 tbsp", "Mustard seeds (black) – 1 tsp", "Hing (asafoetida) – a pinch", "Curry leaves – a few", "Urad dal – 1 tsp", "Chana dal – 1 tsp", "Ginger – finely chopped", "Green chilli – chopped", "Carrot – finely chopped", "Beans – finely chopped", "Frozen peas – a handful", "Salt – to taste", "Lime juice – 1 tsp", "Optional: cashew nuts, raisins (munakka), coriander leaves"],
+    ingredients: ["Suji (semolina) – 1 cup", "Water – 3 cups (ratio 1:3)", "Oil – 2 tbsp", "Ghee – 1 tbsp", "Mustard seeds (black) – 1 tsp", "Hing (asafoetida) – a pinch", "Curry leaves – a few", "Urad dal – 1 tsp", "Chana dal – 1 tsp", "Ginger – finely chopped", "Green chilli – chopped", "Carrot – finely chopped", "Beans – finely chopped", "Frozen peas – a handful", "Salt – to taste", "Lime juice – 1 tsp", "Optional: cashew nuts, raisins (munakka), coriander leaves"],
     steps: [
       "Heat a pan and dry roast the suji on medium flame for about 3 minutes until a light aroma appears. Keep aside.",
       "Heat oil in a pan, add black mustard seeds and let them crackle.",

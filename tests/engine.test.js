@@ -213,6 +213,13 @@ t("all book recipes parse and scale without throwing", () => {
   });
 });
 
+t("book quantities recovered from the original PDF: Upama suji and Momfali peanuts", () => {
+  const suji = ing(R.upama, "Suji");
+  assert.deepStrictEqual([suji.min, suji.unit], [1, "cup"]);
+  const pn = ing(R["momfali-chakhna"], "Peanuts");
+  assert.deepStrictEqual([pn.min, pn.max, pn.unit], [2, 2.5, "x:bowl"]);
+});
+
 t("cooking cues: temperature and time are found, not multiplied", () => {
   const c = E.extractCues(R["potato-chips"]);
   assert.ok(c.temps.some((x) => x.text === "170°C"));

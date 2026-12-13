@@ -521,6 +521,7 @@
         '<div class="row"><button class="btn pri" data-act="backup">Export backup</button><label class="btn">Restore (merge)<input type="file" accept=".json,application/json" data-in="restore" data-mode="merge" hidden></label><label class="btn">Restore (replace)<input type="file" accept=".json,application/json" data-in="restore" data-mode="replace" hidden></label></div>' +
         '<p class="muted small">Data on this phone: ' + Math.round(used / 1024) + " KB · " + S.list().length + " recipes · " + db().feasts.length + " menus</p></div>" +
       '<div class="card-s"><h3 class="sec">Recipe book</h3><div class="row"><button class="btn" data-act="go" data-arg="#/book">Open the printed book</button></div></div>' +
+      '<div class="card-s"><h3 class="sec">Contact</h3><p class="small">Message us directly on WhatsApp: <b>+977 98219 98048</b></p><div class="row"><button class="btn wa-btn" data-act="whatsapp"><svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M16 2.5C8.5 2.5 2.5 8.4 2.5 15.8c0 2.5.7 4.9 2 7L2.6 29.5l6.9-1.9c2 1.1 4.3 1.7 6.5 1.7 7.5 0 13.5-5.9 13.5-13.3S23.5 2.5 16 2.5z"/></svg> Message on WhatsApp</button></div></div>' +
       '<div class="card-s"><h3 class="sec">Software update</h3><div class="row"><button class="btn" data-act="openUpdate">Check for updates…</button></div></div>' +
       '<p class="muted small center">Bhoga Recipes · Kamala Lochana Dasa · Smart Kitchen 2.0</p></div>';
   };

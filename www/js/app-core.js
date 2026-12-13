@@ -34,6 +34,17 @@ var BhogaApp = (function (E, S) {
     if (navigator.share) return navigator.share({ title: title, text: text }).catch(function () {});
     copyText(text);
   }
+  // Opens an https link outside the app (WhatsApp, maps…). Uses the native intent when available.
+  function openExternal(url) {
+    var k = K();
+    if (k && k.openUrl) return k.openUrl({ url: url }).catch(function () { window.open(url, "_blank"); });
+    window.open(url, "_blank");
+  }
+  App.openExternal = openExternal;
+  var WA_NUMBER = "9779821998048";
+  App.actions.whatsapp = function () {
+    openExternal("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("Hare Krishna, I am using the Bhoga Recipes app."));
+  };
   function shareFile(name, text, mime) {
     var k = K();
     if (k && k.shareFile) return k.shareFile({ name: name, text: text, mime: mime || "application/json" }).catch(function (e) { toast(e.message || "Could not share"); });

@@ -29,6 +29,12 @@ small, .small { font-size: .86rem; }
 .topbar .ib { border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; border-radius: 999px; min-width: 40px; height: 40px; padding: 0 12px; cursor: pointer; }
 body.cooking .topbar, body.cooking .tabs { display: none; }
 
+/* ---------- WhatsApp ---------- */
+.topbar .ib.wa { background: #fff; border-color: #fff; padding: 0 9px; display: flex; align-items: center; justify-content: center; }
+.topbar .ib.wa svg { display: block; }
+.wa-btn { background: #25D366; border-color: #25D366; color: #fff; font-weight: 600; }
+.wa-btn svg { margin-right: 4px; }
+
 /* ---------- bottom tabs ---------- */
 .tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); box-shadow: 0 -2px 10px rgba(0,0,0,.06); }
 .tabs a { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 2px 7px; text-decoration: none; color: var(--muted); font-size: .72rem; }

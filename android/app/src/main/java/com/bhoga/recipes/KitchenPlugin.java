@@ -135,6 +135,21 @@ public class KitchenPlugin extends Plugin {
         call.resolve();
     }
 
+    /** Opens an HTTPS link in another app (WhatsApp for wa.me links, or the browser). */
+    @PluginMethod
+    public void openUrl(PluginCall call) {
+        String url = call.getString("url", "");
+        if (!url.startsWith("https://")) { call.reject("Only HTTPS addresses are allowed."); return; }
+        try {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            getContext().startActivity(intent);
+            call.resolve();
+        } catch (Exception e) {
+            call.reject("Could not open the link: " + e.getMessage());
+        }
+    }
+
     /** HTTPS-only request for the optional online AI. Never logs headers or bodies. */
     @PluginMethod
     public void httpRequest(PluginCall call) {
