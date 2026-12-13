@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#6b1e1e">
 <meta name="description" content="Bhoga Recipes by Kamala Lochana Dasa, January 2026">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
 <title>Bhoga Recipes</title>
 <style>
   :root{
@@ -189,17 +189,37 @@
   .sw{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:10px; font-size:.92rem; }
   @media print{ .ov{ display:none !important; } }
 </style>
+<link rel="stylesheet" href="css/app.css?v=2.0">
 </head>
 <body>
 
-<header class="bar">
-  <span class="bt">Bhoga Recipes</span>
-  <button type="button" onclick="document.getElementById('contents').scrollIntoView({behavior:'smooth'})">Contents</button>
-  <button type="button" onclick="BhogaSettings.open()">Settings</button>
-  <button type="button" onclick="window.print()">Print / Save PDF</button>
+<header class="topbar">
+  <a class="brand" href="#/recipes"><img src="icon-192.png" alt=""><span>Bhoga Recipes</span></a>
+  <button type="button" class="ib" data-act="go" data-arg="#/book" title="The printed recipe book" aria-label="Book">📖</button>
+  <button type="button" class="ib" data-act="theme" title="Light / dark" aria-label="Light or dark theme">◐</button>
+  <button type="button" class="ib" data-act="go" data-arg="#/settings" title="Settings" aria-label="Settings">⚙</button>
 </header>
 
-<main id="book"></main>
+<main id="view"></main>
+
+<!-- The original printed-book view (unchanged) -->
+<section id="bookView" hidden>
+  <div class="booktools">
+    <button class="btn small" type="button" onclick="document.getElementById('contents').scrollIntoView({behavior:'smooth'})">Contents</button>
+    <button class="btn small pri" type="button" data-act="printBook">Print / Save PDF</button>
+  </div>
+  <main id="book"></main>
+</section>
+<div id="printArea"></div>
+
+<nav class="tabs" aria-label="Main">
+  <a href="#/recipes" data-tab="recipes"><span>📜</span>Recipes</a>
+  <a href="#/calc" data-tab="calc"><span>🧮</span>Calculator</a>
+  <a href="#/feast" data-tab="feast"><span>🪔</span>Feast</a>
+  <a href="#/ai" data-tab="ai"><span>✨</span>Bhoga AI</a>
+  <a href="#/lists" data-tab="lists"><span>🛒</span>Lists</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
 
 <script src="recipes.js"></script>
 <script>
@@ -530,5 +550,11 @@ var BhogaSettings = (function () {
   return { open: open };
 })();
 </script>
+<script src="js/engine.js?v=2.0"></script>
+<script src="js/store.js?v=2.0"></script>
+<script src="js/ai.js?v=2.0"></script>
+<script src="js/app-core.js?v=2.0"></script>
+<script src="js/app-tools.js?v=2.0"></script>
+<script>BhogaApp.start();</script>
 </body>
 </html>
