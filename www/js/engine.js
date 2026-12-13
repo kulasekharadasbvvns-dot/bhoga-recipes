@@ -371,6 +371,8 @@
   var BOOK_YIELDS = {
     // Only yields the book itself states. Every other recipe starts as "1 batch as written".
     "feast-25": { qty: 25, unit: "devotees", label: "", confirmed: true, from: "Book title: Food for 25 Devotees" },
+    "butter-bread": { qty: 4, unit: "breads", label: "", confirmed: true, from: "Your recipe (update 2.0.1): yield 4 breads" },
+    "carob-cupcakes": { qty: 25, unit: "cupcakes", label: "23–25 per batch", confirmed: true, from: "Your recipe (update 2.0.1): 23–25 cupcakes; 25 = oven capacity" },
     "potato-chips": { qty: 10, unit: "packets", label: "50 g packets", confirmed: true, from: "Book: 2 kg potato gives 10 packets of 50 g" }
   };
 
@@ -395,7 +397,7 @@
 
     return {
       id: r.id, name: r.name, category: r.category || "", emoji: r.emoji || "🍽️",
-      source: "book", isFeast: !!r.isFeast,
+      source: "book", addedIn: r.addedIn || null, isFeast: !!r.isFeast,
       yield: { qty: y.qty, unit: y.unit, label: y.label, confirmed: y.confirmed, from: y.from },
       groups: groups, stepGroups: stepGroups,
       table: r.table || null, note: r.note || "", missing: r.missing || "",

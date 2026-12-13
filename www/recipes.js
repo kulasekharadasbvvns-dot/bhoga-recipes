@@ -141,5 +141,43 @@ window.RECIPES = [
     steps: [],
     note: "Total tomato used: 9 kg.",
     missing: "The book gives quantities only. Cooking steps for each dish are not written in the book."
+  },
+  {
+    id: "butter-bread", name: "Butter Bread", category: "Bakery", emoji: "🍞", addedIn: "2.0.1",
+    ingredients: ["Maida – 1240 g", "Lukewarm water – 780 g (4 cups)", "Sugar – 80–90 g", "Salt – 10–15 g", "Milk powder – 10 g", "Yeast – 10 g", "Butter – as required", "Ghee – for brushing"],
+    steps: [
+      "Take 4 cups of lukewarm water.",
+      "Add sugar and milk powder. Mix well.",
+      "Add yeast and leave it for 15 minutes to activate.",
+      "Add maida and salt.",
+      "Mix and knead the dough properly.",
+      "Add butter at the end and knead well.",
+      "Cover the dough and allow it to rest for 1 hour.",
+      "Divide the dough into 4 equal portions, shape them and place them in baking tins.",
+      "Allow them to rest for another 30 minutes.",
+      "Bake in a preheated OTG at 170°C for 30 minutes.",
+      "After baking, brush ghee over the bread to keep it soft and give it a buttery taste."
+    ],
+    note: "Important: avoid adding concentrated salt directly to the yeast during activation."
+  },
+  {
+    id: "carob-cupcakes", name: "Carob Cupcakes (Eggless)", category: "Bakery", emoji: "🧁", addedIn: "2.0.1",
+    ingredients: ["Cake mix – 555 g", "Carob powder – 20 g", "Water – 2 cups", "Butter – 2 tablespoons", "Chocolate essence – a few drops", "Dry fruits – optional"],
+    steps: [
+      "Take 555 g of cake mix.",
+      "Add 20 g of carob powder.",
+      "Mix the dry ingredients properly.",
+      "Add 2 cups of water.",
+      "Add 2 tablespoons of butter.",
+      "Add a few drops of chocolate essence.",
+      "Add dry fruits if desired.",
+      "Mix well to prepare a smooth batter.",
+      "Fill each cupcake mould with approximately 45 g of batter.",
+      "Preheat the OTG for 10 minutes.",
+      "Bake at 175°C for 1 hour.",
+      "Check whether the cupcakes are fully baked before removing them.",
+      "Allow them to cool."
+    ],
+    note: "Total dry mix (cake mix + carob powder): 575 g. About 45 g of batter per cupcake. One batch gives 23–25 cupcakes; 25 is the oven capacity."
   }
 ];

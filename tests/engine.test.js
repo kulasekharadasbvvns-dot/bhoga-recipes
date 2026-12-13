@@ -220,6 +220,29 @@ t("book quantities recovered from the original PDF: Upama suji and Momfali peanu
   assert.deepStrictEqual([pn.min, pn.max, pn.unit], [2, 2.5, "x:bowl"]);
 });
 
+t("update 2.0.1: Butter Bread scales from 4 breads; salt range stays a range", () => {
+  const bb = R["butter-bread"];
+  assert.strictEqual(bb.yield.qty, 4);
+  const sc = E.scaleRecipe(bb, 8);
+  const salt = ing(bb, "Salt");
+  const s = E.scaleIngredient(salt, sc.factor);
+  assert.strictEqual(E.fmtAmount(s.min, s.max, s.unit), "20–30 g");
+  const maida = E.scaleIngredient(ing(bb, "Maida"), sc.factor);
+  assert.strictEqual(maida.min, 2480);
+  const water = ing(bb, "Lukewarm water");
+  assert.strictEqual(water.alt[0].unit, "cup");
+});
+
+t("update 2.0.1: Carob Cupcakes keep 575 g dry mix and yield 25", () => {
+  const cc = R["carob-cupcakes"];
+  assert.strictEqual(cc.yield.unit, "cupcakes");
+  assert.strictEqual(ing(cc, "Cake mix").min + ing(cc, "Carob").min, 575);
+  const sc = E.scaleRecipe(cc, 100);
+  assert.strictEqual(E.scaleIngredient(ing(cc, "Cake mix"), sc.factor).min, 2220);
+  assert.strictEqual(ing(cc, "Chocolate essence").kind, "unspecified");
+  assert.ok(E.extractCues(cc).temps.some((x) => x.text === "175°C"));
+});
+
 t("cooking cues: temperature and time are found, not multiplied", () => {
   const c = E.extractCues(R["potato-chips"]);
   assert.ok(c.temps.some((x) => x.text === "170°C"));

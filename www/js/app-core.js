@@ -226,7 +226,7 @@ var BhogaApp = (function (E, S) {
     var offering = r.offering || settings().devotional.offeringNote;
     var orig = r.bookText ? bookTextHtml(r.bookText) : "";
     return '<div class="screen recipe">' +
-      '<div class="r-hero">' + thumb(r, "r-img") + '<div class="r-title"><div class="rc-cat">' + esc(r.category || "") + (r.source === "user" ? " · My recipe" : r.edited ? " · Edited (book original kept)" : " · From the book") + "</div><h1>" + esc(r.name) + "</h1>" +
+      '<div class="r-hero">' + thumb(r, "r-img") + '<div class="r-title"><div class="rc-cat">' + esc(r.category || "") + (r.source === "user" ? " · My recipe" : r.edited ? " · Edited (book original kept)" : r.addedIn ? " · Added in " + r.addedIn : " · From the book") + "</div><h1>" + esc(r.name) + "</h1>" +
         '<div class="rc-badges">' + devBadges(r) + "</div></div>" +
         (r.isSection ? "" : '<button class="fav' + (S.isFav(r.id) ? " on" : "") + '" data-act="fav" data-arg="' + esc(r.id) + '" aria-label="Favourite">★</button>') + "</div>" +
 
